@@ -7,7 +7,6 @@ if ($id) {
     $conn->query("DELETE FROM bookings WHERE id = $id");
 }
 
-// go back to bookings page
 header("Location: bookings.php");
 exit;
 ?>

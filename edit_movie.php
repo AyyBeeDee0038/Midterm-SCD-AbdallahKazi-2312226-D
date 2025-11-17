@@ -6,7 +6,6 @@ $res = $conn->query("SELECT * FROM movies WHERE id = $id");
 $movie = $res->fetch_assoc();
 if (!$movie) { echo "Not found"; exit; }
 
-// prepare movie_date for the date input (YYYY-MM-DD) or empty
 $movie_date_value = '';
 if (!empty($movie['movie_date'])) {
     $movie_date_value = date('Y-m-d', strtotime($movie['movie_date']));
